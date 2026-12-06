@@ -6697,5 +6697,19 @@
     "matchedTitle": "Harga Lemari Gantung Plastik Jabodetabek: Pilihan & Estimasi Biaya 2026",
     "taggedAt": "2026-12-02T02:40:04.453Z",
     "algoVersion": 4
+  },
+  "harga lemari kecil kayu": {
+    "reason": "similar to existing article",
+    "matchedFile": "harga-lemari-kayu-kecil.md",
+    "matchedTitle": "Harga Lemari Kayu Kecil: Estimasi & Pilihan Custom 2026",
+    "taggedAt": "2026-12-06T16:07:28.180Z",
+    "algoVersion": 4
+  },
+  "harga lemari kayu kecil 1 pintu": {
+    "reason": "similar to existing article",
+    "matchedFile": "harga-lemari-kayu-kecil.md",
+    "matchedTitle": "Harga Lemari Kayu Kecil: Estimasi & Pilihan Custom 2026",
+    "taggedAt": "2026-12-06T16:07:28.484Z",
+    "algoVersion": 4
   }
 }
