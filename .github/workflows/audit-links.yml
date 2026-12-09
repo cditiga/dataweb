@@ -1,0 +1,42 @@
+name: Audit Links (manual, hanya membaca)
+
+# Dijalankan MANUAL dari tab Actions → "Audit Links (manual, hanya membaca)" → Run workflow.
+# TIDAK mengubah apa pun dan TIDAK meng-commit. Hasilnya ada di log dan di Artifacts (link-audit-report.json).
+# Tanpa AI, tanpa secret. Detail kategori: komentar di bagian atas tools/audit-links.js.
+on:
+  workflow_dispatch:
+    inputs:
+      show:
+        description: 'Jumlah contoh yang ditampilkan per kategori di log'
+        type: string
+        default: '8'
+
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Audit link
+        env:
+          IN_SHOW: ${{ inputs.show }}
+        run: node tools/audit-links.js --show="$IN_SHOW"
+
+      - name: Upload report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: link-audit-report
+          path: link-audit-report.json
+          if-no-files-found: ignore

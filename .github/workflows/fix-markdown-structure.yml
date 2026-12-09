@@ -1,0 +1,90 @@
+name: Fix Markdown Structure (manual, sekali pakai)
+
+# Dijalankan MANUAL dari tab Actions → "Fix Markdown Structure (manual, sekali pakai)" → Run workflow.
+#   mode = dry-run : hanya pratinjau + laporan di log (tidak mengubah apa pun)
+#   mode = apply   : rapikan struktur Markdown artikel lama, commit, push, lalu deploy
+#   dir            : folder yang dirapikan (default content/blog; isi "content" untuk SEMUA folder — jauh lebih banyak file)
+# Tanpa AI, tanpa secret Cloudflare. Detailnya: tools/fix-markdown-structure.js + tools/lib/md-lint.js.
+# Setelah apply selesai, file ini dan tools/fix-markdown-structure.js boleh dihapus
+# (tools/lib/md-lint.js JANGAN dihapus: dipakai generate-articles.js dan revise-articles.js lewat lib/article-postprocess.js).
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'dry-run = hanya pratinjau | apply = rapikan + commit + deploy'
+        type: choice
+        options: [dry-run, apply]
+        default: dry-run
+      dir:
+        description: 'Folder yang dirapikan (content/blog = artikel blog saja; content = semua folder)'
+        type: string
+        default: 'content/blog'
+
+# Satu grup dengan workflow lain yang menulis ke master (generate/revise/recycle/fix-orphans/dedupe)
+concurrency:
+  group: dataweb-repo-write
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  actions: write   # untuk memicu deploy.yml (push dengan GITHUB_TOKEN tidak memicu workflow lain)
+
+jobs:
+  fix-markdown-structure:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Rapikan
+        env:
+          IN_MODE: ${{ inputs.mode }}
+          IN_DIR: ${{ inputs.dir }}
+        run: |
+          if [ "$IN_MODE" = "apply" ]; then
+            node tools/fix-markdown-structure.js --apply --show=5 --dir="$IN_DIR"
+          else
+            node tools/fix-markdown-structure.js --show=8 --dir="$IN_DIR"
+          fi
+
+      - name: Commit and Push Fixes
+        id: commit_push
+        if: inputs.mode == 'apply'
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "GitHub Action"
+          git add content/
+          if git diff --staged --quiet; then
+            echo "ℹ️  Tidak ada yang perlu dirapikan."
+            echo "published=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git commit -m "Normalize Markdown structure of existing articles"
+          for i in 1 2 3 4 5; do
+            if git push origin master; then
+              echo "✅ Push berhasil (percobaan $i)."
+              echo "published=true" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+            if [ "$i" -eq 5 ]; then echo "❌ Push gagal 5x — cek manual." >&2; exit 1; fi
+            sleep $(( (RANDOM % 10) + 5 ))
+            git fetch origin master
+            git stash push -u -m "pre-rebase-autostash" || true
+            git rebase origin/master
+            git stash drop || true
+          done
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Trigger Deploy
+        if: steps.commit_push.outputs.published == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh workflow run deploy.yml --ref master

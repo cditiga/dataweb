@@ -62,6 +62,9 @@ const TS = require('./lib/title-style.js');
 // lihat lib/promo.js dan prompts/promo-profile.json.
 const PM = require('./lib/promo.js');
 
+// Perbaikan kebocoran link + perapian struktur Markdown (deterministik, tanpa AI) — lib/leak-guard.js dan lib/md-lint.js.
+const PP = require('./lib/article-postprocess.js');
+
 function renderTemplate(str, vars) {
   return str.replace(/\{\{(\w+)\}\}/g, (_, key) => (key in vars ? vars[key] : `{{${key}}}`));
 }
@@ -1255,6 +1258,14 @@ function parseAndSave(raw, keyword, slug, imagePath, greeting, relatedCandidates
   body = enforceInternalLinks(promoGuard.body, relatedCandidates.map(c => c.url), 2);
   body = PM.restorePromoLinks(body, promoGuard.saved);
 
+  // Perbaiki kebocoran link (mis. [Baca juga ... [teks](/url/)]) dan rapikan struktur Markdown (heading, daftar, baris kosong).
+  {
+    const titles = new Map(relatedCandidates.map(c => [c.url, c.title]));
+    const pp = PP.postProcess(body, { titles });
+    if (pp.fixes.length) console.log(`   🧹 Dirapikan: ${pp.fixes.join('; ')}`);
+    body = pp.text;
+  }
+
   const today   = new Date().toISOString().split('T')[0];
   const type    = detectType(keyword);
   const tagToml = tags.map(t => `"${t}"`).join(', ');
@@ -1360,6 +1371,7 @@ function validateArticle(filePath) {
   TS.titleIssues(fmTitle.replace(/\\"/g, '"'), fmKeyword).forEach(i => issues.push(`⚠️  Judul: ${i}`));
 
   PM.promoIssues(bodyOnly).forEach(i => issues.push(`⚠️  Promosi: ${i}`));
+  PP.issues(bodyOnly).forEach(i => issues.push(`⚠️  Struktur/Link: ${i}`));
 
   const openingIssues = checkOpeningVariety(bodyOnly);
   issues.push(...openingIssues);

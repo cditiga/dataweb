@@ -55,6 +55,9 @@ const {
 // Deterministic, crash-proof Markdown table rendering — see lib/safe-table.js.
 const { renderSafeTables, hasLeftoverTableMarkers } = require('./lib/safe-table.js');
 
+// Perbaikan kebocoran link + perapian struktur Markdown (deterministik, tanpa AI) — lib/leak-guard.js dan lib/md-lint.js.
+const PP = require('./lib/article-postprocess.js');
+
 function renderTemplate(str, vars) {
   return str.replace(/\{\{(\w+)\}\}/g, (_, key) => (key in vars ? vars[key] : `{{${key}}}`));
 }
@@ -507,6 +510,17 @@ async function main() {
         log('   ⚠️  Leftover [[TABEL_...]] marker found after table rendering — check article manually.');
       }
       revisedContent = enforceInternalLinks(revisedContent, relatedCandidates.map(c => c.url), 2);
+
+      // Perbaiki kebocoran link (mis. [Baca juga ... [teks](/url/)]) dan rapikan struktur Markdown
+      // (heading, daftar, baris kosong). Peringatan sisa hanya dicatat, tidak menolak revisi.
+      {
+        const titles = new Map(relatedCandidates.map(c => [c.url, c.title]));
+        const pp = PP.postProcess(revisedContent, { titles });
+        if (pp.fixes.length) log(`   🧹 Dirapikan: ${pp.fixes.join('; ')}`);
+        revisedContent = pp.text;
+        const warn = PP.issues(revisedContent, { titles });
+        if (warn.length) log(`   ⚠️  Peringatan: ${warn.join('; ')}`);
+      }
 
       const issues = validateFinalContent(parsed.content, revisedContent, location);
 
