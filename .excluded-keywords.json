@@ -6732,5 +6732,26 @@
     "matchedTitle": "Harga Lemari Kecil Plastik: Pilihan Hemat untuk Ruang Sempit",
     "taggedAt": "2026-12-07T19:36:45.687Z",
     "algoVersion": 4
+  },
+  "harga lemari makan minimalis": {
+    "reason": "similar to existing article",
+    "matchedFile": "harga-lemari-makan-gantung.md",
+    "matchedTitle": "Harga Lemari Makan Gantung: Estimasi & Pilihan Custom 2026",
+    "taggedAt": "2026-12-09T21:04:40.436Z",
+    "algoVersion": 4
+  },
+  "harga lemari makan murah": {
+    "reason": "similar to existing article",
+    "matchedFile": "harga-lemari-makan-gantung.md",
+    "matchedTitle": "Harga Lemari Makan Gantung: Estimasi & Pilihan Custom 2026",
+    "taggedAt": "2026-12-09T21:04:40.438Z",
+    "algoVersion": 4
+  },
+  "harga lemari plastik laci": {
+    "reason": "similar to existing article",
+    "matchedFile": "harga-lemari-laci-plastik.md",
+    "matchedTitle": "Tersedia Harga Lemari Laci Plastik Terjangkau dari CDI",
+    "taggedAt": "2026-12-09T21:04:40.469Z",
+    "algoVersion": 4
   }
 }
