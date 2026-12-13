@@ -6774,5 +6774,12 @@
     "matchedTitle": "Harga Lemari Pakaian Aluminium: Sebelum Membeli, Cek Estimasi 2026",
     "taggedAt": "2026-12-11T23:49:21.536Z",
     "algoVersion": 4
+  },
+  "lemari pakaian kayu minimalis": {
+    "reason": "similar to existing article",
+    "matchedFile": "harga-lemari-pakaian-kayu.md",
+    "matchedTitle": "Harga Lemari Pakaian Kayu: Estimasi Biaya & Tips Cerdas 2026",
+    "taggedAt": "2026-12-13T21:54:43.306Z",
+    "algoVersion": 4
   }
 }
