@@ -1,6 +1,7 @@
 ---
 title: "Batu Split untuk Cor: Harga & Panduan Lengkap di Jabodetabek"
 date: "2026-12-24"
+lastmod: "2026-12-24"
 categories:
  - "blog"
 type: "service"
@@ -12,27 +13,26 @@ author: "Ibnu Koesnady"
 toc: true
 draft: false
 ---
+**Batu Split untuk Cor: Harga & Panduan Lengkap di Jabodetabek** - Hai Mitra CDI! Sedang mempersiapkan proyek pengecoran? Fondasi rumah, jalan, atau konstruksi lainnya? Nah, keberhasilan pengecoran sangat bergantung pada pemilihan material yang tepat. Salah satu komponen kunci yang sering terlupakan adalah batu split. Faktanya, lebih dari 80% kekuatan awal beton berasal dari agregat kasar seperti batu split. Memilih jenis dan kualitas yang sesuai akan berdampak besar pada kekuatan dan umur bangunan, sekaligus menekan biaya konstruksi. Artikel ini akan membahas secara mendalam tentang batu split untuk cor, mulai dari jenis-jenisnya, perkiraan harga, hingga tips memilih yang paling optimal untuk proyek Mitra CDI.
 
-**Batu Split untuk Cor: Harga & Panduan Lengkap di Jabodetabek** - Mitra CDI yang berbahagia, apakah Mitra sedang merencanakan proyek pengecoran? Mungkin untuk fondasi rumah, jalan, atau bangunan lainnya? Pengecoran yang kokoh memerlukan material yang tepat, dan batu split adalah salah satu komponen kunci. Lebih dari 80% kekuatan awal beton berasal dari agregat kasar seperti batu split. Pemilihan jenis dan kualitas batu split berpengaruh signifikan terhadap durabilitas dan biaya konstruksi. Artikel ini akan membahas tuntas mengenai batu split untuk cor, termasuk jenis, harga, hingga tips memilih yang terbaik untuk proyek Mitra CDI.
+## Mengenal Berbagai Jenis Batu Split untuk Pengecoran
 
-## Memahami Jenis-Jenis Batu Split untuk Cor
+Batu split itu beragam, Mitra! Tidak semua jenis sama. Setiap jenis memiliki karakteristik dan kegunaan unik. Secara garis besar, batu split diklasifikasikan berdasarkan ukuran dan asal batuan. Memahami perbedaan ini penting agar Anda bisa membuat keputusan yang tepat.
 
-Mitra CDI, batu split bukanlah satu jenis material yang seragam. Terdapat beberapa jenis yang umum digunakan dalam pengecoran, masing-masing dengan karakteristik dan kegunaan yang berbeda. Secara umum, batu split diklasifikasikan berdasarkan ukuran dan jenis batuan asalnya.
+Berikut adalah beberapa jenis batu split yang umum digunakan:
 
-Jenis batu split yang paling sering digunakan antara lain:
+- **Batu Split Gunung:** Dihasilkan dari pecahan batuan gunung. Pilihan ekonomis dengan ketersediaan melimpah. Ideal untuk pekerjaan umum seperti lantai kerja atau lapisan dasar.
+- **Batu Split Andesit:** Berasal dari batuan vulkanik andesit yang dikenal keras dan tahan abrasi. Pilihan tepat untuk proyek-proyek berat, seperti jalan raya atau struktur pelabuhan.
+- **Batu Split Basalt:** Serupa dengan andesit, tetapi memiliki tekstur yang lebih halus sehingga kadang digunakan untuk aplikasi visual. Cocok untuk permukaan yang memerlukan estetika tertentu.
+- **Batu Split Koral:** Berasal dari karang yang dihancurkan. Walaupun lebih mahal, unggul dalam hal isolasi suara dan termal.
 
-- **Batu Split Gunung:** Berasal dari pecahan batuan gunung. Harganya relatif terjangkau dan banyak tersedia. Cocok untuk pekerjaan umum seperti lantai kerja atau lapisan dasar.
-- **Batu Split Andesit:** Berasal dari batuan vulkanik andesit yang lebih keras dan tahan aus. Sering digunakan untuk proyek-proyek yang membutuhkan kekuatan ekstra, seperti jalan raya atau dermaga.
-- **Batu Split Basalt:** Mirip dengan andesit, namun memiliki tekstur yang lebih halus. Cocok untuk aplikasi dekoratif atau permukaan yang membutuhkan tampilan estetis.
-- **Batu Split Koral:** Berasal dari karang yang telah dihancurkan. Harganya lebih mahal, namun memiliki keunggulan dalam hal isolasi suara dan termal.
+Jenis batu split yang paling cocok tergantung kebutuhan proyek Anda. Untuk fondasi rumah, andesit atau basalt sangat disarankan karena kekuatan dan daya tahannya. Kami siap menyediakan berbagai opsi batu split yang sesuai dengan kebutuhan proyek Mitra CDI.
 
-Pemilihan jenis batu split harus disesuaikan dengan kebutuhan proyek. Untuk fondasi rumah, batu split andesit atau basalt umumnya lebih direkomendasikan karena kekuatan dan daya tahannya yang lebih tinggi. Kami, sebagai penyedia material bangunan terpercaya, menyediakan berbagai pilihan batu split yang sesuai dengan kebutuhan Mitra CDI.
+## Perkiraan Harga Batu Split untuk Cor di Area Jabodetabek
 
-## Estimasi Harga Batu Split untuk Cor di Jabodetabek
+Harga batu split untuk cor bisa bervariasi tergantung jenis, ukuran, dan lokasi pembelian. Untuk gambaran, di wilayah Jabodetabek pada tahun 2026, harga umumnya berkisar antara Rp 300.000 hingga Rp 600.000 per truk (kapasitas sekitar 6-8 kubik). Namun, harga ini bersifat fluktuatif dan bisa berubah sewaktu-waktu. Dapatkan penawaran terbaru dan terakurat untuk kebutuhan proyek Anda dengan menghubungi Kami.
 
-Harga batu split untuk cor bervariasi tergantung pada jenis, ukuran, dan lokasi pembelian. Di wilayah Jabodetabek pada tahun 2026, harga batu split berkisar antara Rp 300.000 hingga Rp 600.000 per truk (sekitar 6-8 kubik). Harga ini bersifat estimasi dan dapat berubah sewaktu-waktu — hubungi Kami untuk penawaran terbaru dan paling akurat sesuai kebutuhan proyek Mitra CDI.
-
-Sebagai gambaran, berikut adalah estimasi harga per meter kubik:
+Berikut adalah perkiraan harga per meter kubik untuk referensi:
 
 | Jenis Batu Split | Estimasi Harga per m³ (Rp) |
 |---|---|
@@ -40,21 +40,21 @@ Sebagai gambaran, berikut adalah estimasi harga per meter kubik:
 | Batu Split Andesit | 60.000 - 80.000 |
 | Batu Split Basalt | 70.000 - 90.000 |
 
-Perlu diingat bahwa harga tersebut belum termasuk biaya pengiriman dan bongkar muat. Selain itu, harga juga dapat dipengaruhi oleh kondisi pasar dan permintaan. Kami di Creative Design Interior menawarkan skema harga *all-in-one* yang sudah termasuk material, pengiriman, dan bongkar muat, sehingga Mitra CDI dapat memperkirakan biaya secara lebih akurat.
+Ingat, harga ini belum termasuk biaya pengiriman dan bongkar muat. Kondisi pasar dan permintaan juga dapat memengaruhi harga. Creative Design Interior menawarkan solusi harga yang komprehensif, sudah termasuk material, pengiriman, dan bongkar muat. Dengan begitu, Mitra CDI dapat menghitung anggaran proyek secara lebih tepat.
 
 ![Tumpukan batu split di area penyimpanan material bangunan](/images/product/split-cor.jpg)
 
-## Tips Memilih Batu Split Berkualitas untuk Pengecoran
+## Panduan Memilih Batu Split Berkualitas untuk Hasil Cor Terbaik
 
-Memilih batu split yang berkualitas sangat penting untuk memastikan kekuatan dan durabilitas beton. Berikut adalah beberapa tips yang dapat Mitra CDI perhatikan:
+Memilih batu split yang berkualitas adalah kunci untuk mendapatkan beton yang kuat dan tahan lama. Berikut beberapa hal yang perlu diperhatikan saat memilih:
 
-1.  **Perhatikan Ukuran Agregat:** Ukuran batu split harus sesuai dengan spesifikasi proyek. Terlalu besar atau terlalu kecil dapat mengurangi kekuatan beton. Standar SNI mengatur ukuran agregat yang ideal untuk berbagai aplikasi.
-2.  **Pastikan Kebersihan Material:** Batu split harus bebas dari kotoran, lumpur, dan bahan organik. Kotoran dapat mengganggu proses pengikatan semen dan mengurangi kekuatan beton.
-3.  **Periksa Kekerasan dan Ketahanan:** Batu split yang berkualitas memiliki kekerasan dan ketahanan yang baik terhadap abrasi dan cuaca.
-4.  **Pilih Penyedia Terpercaya:** Beli batu split dari penyedia yang memiliki reputasi baik dan dapat menjamin kualitas produk.
+1.  **Sesuaikan Ukuran Agregat:** Pastikan ukuran batu split sesuai dengan spesifikasi proyek Anda. Ukuran yang tidak tepat dapat menurunkan kekuatan beton. Selalu rujuk standar SNI untuk ukuran agregat yang direkomendasikan.
+2.  **Prioritaskan Kebersihan Material:** Pilih batu split yang bersih dari kotoran, lumpur, dan bahan organik. Kontaminan ini dapat mengganggu proses pengikatan semen dan memperlemah beton.
+3.  **Periksa Kekerasan & Daya Tahan:** Batu split yang baik memiliki kekerasan dan ketahanan yang tinggi terhadap abrasi dan cuaca ekstrem.
+4.  **Percayakan Pada Penyedia Terpercaya:** Beli dari supplier yang memiliki reputasi baik dan menjamin kualitas produk.
 
-Kami di Creative Design Interior menjamin kualitas batu split yang Kami sediakan. Batu split Kami telah melalui proses penyaringan yang ketat untuk memastikan kebersihan dan kesesuaian dengan standar SNI. Dengan pengalaman lebih dari 10 tahun di industri ini, Kami siap membantu Mitra CDI memilih batu split yang tepat untuk proyek pengecoran.
+Kami di Creative Design Interior menjamin kualitas batu split yang kami jual. Setiap material telah melalui proses seleksi ketat untuk memastikan kebersihan dan kesesuaian dengan standar SNI. Dengan pengalaman lebih dari 10 tahun, kami siap memberikan solusi terbaik untuk proyek pengecoran Mitra CDI.
 
-Jika Mitra sedang mencari material berkualitas untuk proyek di wilayah Jakarta, Bogor, Depok, Tangerang, Bekasi, Cikarang, Karawang, Bandung, Serang, Purwakarta, Cilegon, Cikampek, Subang, atau Rangkasbitung, jangan ragu untuk menghubungi Kami. Kami menawarkan layanan pengiriman gratis (sesuai ketentuan wilayah) dan berbagai pilihan pembayaran yang fleksibel. [Daftar Harga](/daftar-harga/) — untuk mengetahui lebih lanjut. Jangan biarkan proyek Anda terhambat karena material yang tidak berkualitas.
+Apakah Mitra sedang mencari material di Jakarta, Bogor, Depok, Tangerang, Bekasi, Cikarang, Karawang, Bandung, Serang, Purwakarta, Cilegon, Cikampek, Subang, atau Rangkasbitung? Kami melayani seluruh wilayah Jabodetabek dan sekitarnya. Kami menyediakan layanan pengiriman gratis (sesuai ketentuan wilayah) dan opsi pembayaran yang fleksibel. Daftar Harga — Cek penawaran terbaik Kami! Mari wujudkan proyek Anda dengan material berkualitas!
 
-Tim Kami siap membantu mewujudkan proyek Mitra CDI — silakan hubungi melalui tombol **Telepon** atau **WhatsApp** yang tersedia di bawah.
+Jika Anda ingin konsultasi lebih lanjut, jangan ragu untuk menghubungi tim Kami melalui tombol **Telepon** atau **WhatsApp** yang tersedia di bawah. Kami siap membantu! [Jual Material Batu Split Cor di Abadijaya Depok Gratis Ongkir](/batu/jual-material-batu-split-cor-di-abadijaya-depok-gratis-ongkir/) — mungkin referensi ini juga berguna.
