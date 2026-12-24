@@ -6907,5 +6907,19 @@
     "matchedTitle": "Tersedia Jasa Interior Rumah Profesional di Jabodetabek",
     "taggedAt": "2026-12-23T14:18:01.070Z",
     "algoVersion": 4
+  },
+  "harga batako 1 m2": {
+    "reason": "similar to existing article",
+    "matchedFile": "harga-batako-per-biji.md",
+    "matchedTitle": "Harga Batako Per Biji: Panduan Cermat untuk Proyek Anda",
+    "taggedAt": "2026-12-24T14:17:03.524Z",
+    "algoVersion": 4
+  },
+  "harga batako beton": {
+    "reason": "similar to existing article",
+    "matchedFile": "harga-batako-per-biji.md",
+    "matchedTitle": "Harga Batako Per Biji: Panduan Cermat untuk Proyek Anda",
+    "taggedAt": "2026-12-24T14:17:03.526Z",
+    "algoVersion": 4
   }
 }
