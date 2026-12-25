@@ -375,9 +375,6 @@ batu bata merah press
 harga batako 1 m2
 harga batako beton
 harga batu split
-batu split 1 truk
-batu split per kubik
-box culvert ukuran
 box culvert beton
 box culvert precast
 box culvert 40x40
