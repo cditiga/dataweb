@@ -375,10 +375,7 @@ batu bata merah press
 harga batako 1 m2
 harga batako beton
 harga batu split
-box culvert beton
 box culvert precast
-box culvert 40x40
-box culvert 60x60
 harga bulldozer per jam
 sewa bulldozer per jam
 sewa bulldozer harian
