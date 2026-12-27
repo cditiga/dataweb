@@ -376,9 +376,7 @@ harga batako 1 m2
 harga batako beton
 harga batu split
 box culvert precast
-harga bulldozer per jam
 sewa bulldozer per jam
-sewa bulldozer harian
 bulldozer untuk proyek
 jasa bulldozer
 harga jasa cor beton
@@ -386,7 +384,6 @@ jasa cor beton rumah
 jasa cor beton per m3
 jasa cor beton ready mix
 jasa cor dak beton
-harga sewa crane
 sewa crane per jam
 sewa crane harian
 jasa crane proyek
