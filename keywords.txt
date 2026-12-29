@@ -388,8 +388,6 @@ jasa crane proyek
 daftar harga bahan bangunan
 harga bahan bangunan terbaru
 harga bahan bangunan rumah
-harga material bangunan
-harga material konstruksi
 harga panel dak beton
 panel dak beton precast
 ukuran panel dak beton
@@ -398,7 +396,6 @@ jual panel dak beton
 harga dipan kayu minimalis
 dipan kayu minimalis murah
 dipan kayu jati minimalis
-dipan kayu minimalis modern
 dipan kayu ukuran 160x200
 harga sewa excavator
 sewa excavator per jam
@@ -438,7 +435,6 @@ jual pagar panel beton
 harga material bangunan terbaru
 daftar material bangunan
 harga material bangunan rumah
-harga material konstruksi
 toko material bangunan terdekat
 harga pasir per kubik
 harga pasir 1 truk
