@@ -6935,5 +6935,12 @@
     "matchedTitle": "Harga Bulldozer Per Jam: Estimasi & Layanan Sewa di Jabodetabek",
     "taggedAt": "2026-12-28T16:53:44.042Z",
     "algoVersion": 4
+  },
+  "excavator mini harga sewa": {
+    "reason": "similar to existing article",
+    "matchedFile": "harga-sewa-excavator.md",
+    "matchedTitle": "Harga Sewa Excavator: Pertimbangkan Faktor Ini Sebelum Memutuskan",
+    "taggedAt": "2026-12-31T14:45:06.571Z",
+    "algoVersion": 4
   }
 }
