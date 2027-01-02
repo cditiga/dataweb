@@ -6942,5 +6942,12 @@
     "matchedTitle": "Harga Sewa Excavator: Pertimbangkan Faktor Ini Sebelum Memutuskan",
     "taggedAt": "2026-12-31T14:45:06.571Z",
     "algoVersion": 4
+  },
+  "harga hotmix per ton": {
+    "reason": "similar to existing article",
+    "matchedFile": "harga-hotmix-per-m2.md",
+    "matchedTitle": "Harga Hotmix Per M2",
+    "taggedAt": "2027-01-02T14:04:41.919Z",
+    "algoVersion": 4
   }
 }
